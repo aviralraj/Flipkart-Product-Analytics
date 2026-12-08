@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+mysql-connector-python
+plotly
+matplotlib
+seaborn
+jupyter

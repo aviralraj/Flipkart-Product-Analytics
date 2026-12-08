@@ -1,0 +1,26 @@
+# Python environment
+venv/
+env/
+
+# Secrets
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Temporary files
+*.log
+
+dashboard/.streamlit/secrets.toml
+venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.env
